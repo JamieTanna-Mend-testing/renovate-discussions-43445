@@ -9,8 +9,6 @@ jobs:
   tofu:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
       - uses: opentofu/setup-opentofu@v2.0.0
 
       - run: tofu version
